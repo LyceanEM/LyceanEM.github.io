@@ -27,6 +27,21 @@ Every model works on arbitrary triangle meshes, from aircraft and shaped reflect
 
 [Interactive Figures](/files/lyceanem-0.2-embeds.html)
 
+<figure style="margin:2em 0;">
+  <iframe
+    src="https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_05_array_beamforming_002.vtksz"
+    title="Interactive 3D view: a conformal array on a UAV forming one beam"
+    loading="lazy" allowfullscreen
+    style="display:block;width:100%;aspect-ratio:16/10;border:0;border-radius:6px;background:#fff;"></iframe>
+  <figcaption style="font-size:0.9em;color:#555;margin-top:0.5em;">
+    Figure 1. A conformal array on an uncrewed aerial vehicle (UAV) forming one beam, with a peak
+    directivity of 19.4 dBi, from
+    <a href="https://documentation.lyceanem.com/en/latest/auto_examples/05_array_beamforming.html#one-beam">example 5</a>.
+    Drag to turn it and scroll to zoom, or
+    <a href="https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_05_array_beamforming_002.vtksz" target="_blank" rel="noopener">open it full screen</a>.
+  </figcaption>
+</figure>
+
 Figure 1. A conformal array on an uncrewed aerial vehicle (UAV) forming one beam, with a peak directivity of 19.4 dBi, from [example 5](https://documentation.lyceanem.com/en/latest/auto_examples/05_array_beamforming.html#one-beam). Open the [interactive scene](https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_05_array_beamforming_002.vtksz) to turn and zoom it.
 
 Figure 2. One 8 by 8 wavelength plate with a different material in each quarter: a perfect conductor, a 200 Ω resistive sheet, a fibre-skin tensor impedance and a magnetic absorber stack, from [example 12](https://documentation.lyceanem.com/en/latest/auto_examples/12_surface_materials.html#all-four-on-one-mesh). Open the [interactive scene](https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_12_surface_materials_006.vtksz) to turn and zoom it.
