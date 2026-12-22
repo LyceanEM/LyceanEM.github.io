@@ -44,14 +44,6 @@ Every model works on arbitrary triangle meshes, from aircraft and shaped reflect
 
 Figure 1. A conformal array on an uncrewed aerial vehicle (UAV) forming one beam, with a peak directivity of 19.4 dBi, from [example 5](https://documentation.lyceanem.com/en/latest/auto_examples/05_array_beamforming.html#one-beam). Open the [interactive scene](https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_05_array_beamforming_002.vtksz) to turn and zoom it.
 
-Figure 2. One 8 by 8 wavelength plate with a different material in each quarter: a perfect conductor, a 200 Ω resistive sheet, a fibre-skin tensor impedance and a magnetic absorber stack, from [example 12](https://documentation.lyceanem.com/en/latest/auto_examples/12_surface_materials.html#all-four-on-one-mesh). Open the [interactive scene](https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_12_surface_materials_006.vtksz) to turn and zoom it.
-
-Figure 3. A horn and its beam, drawn as a 3D surface with a peak directivity of 20.3 dBi, from [the quick start](https://documentation.lyceanem.com/en/latest/getting_started/quickstart.html#the-result). Open the [interactive scene](https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/_figures/quickstart_horn_pattern.vtksz) to turn and zoom it.
-
-Figure 4. The far-field pattern of the UAV's conformal aperture with every element excited in phase, drawn over the UAV body that blocks part of it, from [example 2](https://documentation.lyceanem.com/en/latest/auto_examples/02_coherently_polarised_array.html#plots). Open the [interactive scene](https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_02_coherently_polarised_array_003.vtksz) to turn and zoom it.
-
-Figure 5. A dihedral corner reflector of two 4 by 4 wavelength plates, the target in the [monostatic RCS example](https://documentation.lyceanem.com/en/latest/auto_examples/09_monostatic_rcs.html#dihedral). Open the [interactive scene](https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_09_monostatic_rcs_002.vtksz) to turn and zoom it.
-
 ## A new engine: Dr.Jit and NumPy
 
 The physics in 0.2 is written once and runs on two engines. [Dr.Jit](https://github.com/mitsuba-renderer/drjit), with Mitsuba 3 for ray tracing, compiles LyceanEM’s Python into fused kernels for NVIDIA GPUs (CUDA with OptiX) or for CPUs (LLVM with Embree). A NumPy engine runs anywhere and serves as the reference that the Dr.Jit engine is tested against.
@@ -71,6 +63,24 @@ The default is unchanged and stays the fastest path: physical optics, with every
 - **Multistatic RCS.** `multistatic_rcs` returns the bistatic scattering matrix for every pair of transmit and receive directions, and `monostatic_rcs` now accepts targets with mixed materials.
 - **Long paths.** Every mesh and point set has its own float64 origin, so the path between them is exact even for space-based solar power links. At 3,600 km and 5.8 GHz, plain float32 coordinates would give a 104° root-mean-square (RMS) phase error. In the [space-to-ground example](https://documentation.lyceanem.com/en/latest/auto_examples/10_space_to_ground_link.html), the modelled power density at nadir matches the link budget to five significant figures.
 
+<figure style="margin:2em 0;">
+  <iframe
+    src="https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_12_surface_materials_006.vtksz"
+    title="Interactive 3D view: a plate with a different material in each quarter"
+    loading="lazy" allowfullscreen
+    style="display:block;width:100%;aspect-ratio:16/10;border:0;border-radius:6px;background:#fff;"></iframe>
+  <figcaption style="font-size:0.9em;color:#555;margin-top:0.5em;">
+    Figure 2. One 8 by 8 wavelength plate with a different material in each quarter: a perfect
+    conductor, a 200 &Omega; resistive sheet, a fibre-skin tensor impedance and a magnetic absorber
+    stack, from
+    <a href="https://documentation.lyceanem.com/en/latest/auto_examples/12_surface_materials.html#all-four-on-one-mesh">example 12</a>.
+    Drag to turn it and scroll to zoom, or
+    <a href="https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_12_surface_materials_006.vtksz" target="_blank" rel="noopener">open it full screen</a>.
+  </figcaption>
+</figure>
+
+Figure 2. One 8 by 8 wavelength plate with a different material in each quarter: a perfect conductor, a 200 Ω resistive sheet, a fibre-skin tensor impedance and a magnetic absorber stack, from [example 12](https://documentation.lyceanem.com/en/latest/auto_examples/12_surface_materials.html#all-four-on-one-mesh). Open the [interactive scene](https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_12_surface_materials_006.vtksz) to turn and zoom it.
+
 The [theory pages](https://documentation.lyceanem.com/en/latest/theory/index.html) give the derivations and references for each mechanism, including [edge currents](https://documentation.lyceanem.com/en/latest/theory/edges.html) and [creeping waves](https://documentation.lyceanem.com/en/latest/theory/creeping.html). [Example 11](https://documentation.lyceanem.com/en/latest/auto_examples/11_edges_creeping_and_cell_materials.html) uses edge currents, creeping waves and materials per triangle together. Edge currents and creeping waves are for perfect conductors only in this release. Transmission through materials, for radomes and lenses, is not modelled yet and is planned for a future release.
 
 ## Holographic beamforming on surfaces
@@ -86,6 +96,55 @@ The design can also be optimised directly. The scattering operator is differenti
 Plotting now uses [PyVista](https://docs.pyvista.org) in place of matplotlib. You can draw scenes and meshes with their normals, 3D patterns over the platform that carries them, azimuth-elevation maps and line graphs. Every result also converts to PyVista datasets with `to_pyvista()`, for your own plots.
 
 The documentation’s 3D figures now have an Interactive Scene tab, like PyVista’s own documentation. Open the tab, drag to turn the model and scroll to zoom. Every figure in this post links to its interactive scene, and here are three more.
+
+<figure style="margin:2em 0;">
+  <iframe
+    src="https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/_figures/quickstart_horn_pattern.vtksz"
+    title="Interactive 3D view: a horn and its beam"
+    loading="lazy" allowfullscreen
+    style="display:block;width:100%;aspect-ratio:16/10;border:0;border-radius:6px;background:#fff;"></iframe>
+  <figcaption style="font-size:0.9em;color:#555;margin-top:0.5em;">
+    Figure 3. A horn and its beam, drawn as a 3D surface with a peak directivity of 20.3 dBi, from
+    <a href="https://documentation.lyceanem.com/en/latest/getting_started/quickstart.html#the-result">the quick start</a>.
+    Drag to turn it and scroll to zoom, or
+    <a href="https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/_figures/quickstart_horn_pattern.vtksz" target="_blank" rel="noopener">open it full screen</a>.
+  </figcaption>
+</figure>
+
+Figure 3. A horn and its beam, drawn as a 3D surface with a peak directivity of 20.3 dBi, from [the quick start](https://documentation.lyceanem.com/en/latest/getting_started/quickstart.html#the-result). Open the [interactive scene](https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/_figures/quickstart_horn_pattern.vtksz) to turn and zoom it.
+
+<figure style="margin:2em 0;">
+  <iframe
+    src="https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_02_coherently_polarised_array_003.vtksz"
+    title="Interactive 3D view: the far-field pattern of a UAV's conformal aperture"
+    loading="lazy" allowfullscreen
+    style="display:block;width:100%;aspect-ratio:16/10;border:0;border-radius:6px;background:#fff;"></iframe>
+  <figcaption style="font-size:0.9em;color:#555;margin-top:0.5em;">
+    Figure 4. The far-field pattern of the UAV's conformal aperture with every element excited in
+    phase, drawn over the UAV body that blocks part of it, from
+    <a href="https://documentation.lyceanem.com/en/latest/auto_examples/02_coherently_polarised_array.html#plots">example 2</a>.
+    Drag to turn it and scroll to zoom, or
+    <a href="https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_02_coherently_polarised_array_003.vtksz" target="_blank" rel="noopener">open it full screen</a>.
+  </figcaption>
+</figure>
+
+Figure 4. The far-field pattern of the UAV's conformal aperture with every element excited in phase, drawn over the UAV body that blocks part of it, from [example 2](https://documentation.lyceanem.com/en/latest/auto_examples/02_coherently_polarised_array.html#plots). Open the [interactive scene](https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_02_coherently_polarised_array_003.vtksz) to turn and zoom it.
+
+<figure style="margin:2em 0;">
+  <iframe
+    src="https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_09_monostatic_rcs_002.vtksz"
+    title="Interactive 3D view: a dihedral corner reflector"
+    loading="lazy" allowfullscreen
+    style="display:block;width:100%;aspect-ratio:16/10;border:0;border-radius:6px;background:#fff;"></iframe>
+  <figcaption style="font-size:0.9em;color:#555;margin-top:0.5em;">
+    Figure 5. A dihedral corner reflector of two 4 by 4 wavelength plates, the target in the
+    <a href="https://documentation.lyceanem.com/en/latest/auto_examples/09_monostatic_rcs.html#dihedral">monostatic RCS example</a>.
+    Drag to turn it and scroll to zoom, or
+    <a href="https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_09_monostatic_rcs_002.vtksz" target="_blank" rel="noopener">open it full screen</a>.
+  </figcaption>
+</figure>
+
+Figure 5. A dihedral corner reflector of two 4 by 4 wavelength plates, the target in the [monostatic RCS example](https://documentation.lyceanem.com/en/latest/auto_examples/09_monostatic_rcs.html#dihedral). Open the [interactive scene](https://documentation.lyceanem.com/en/latest/_static/static_viewer.html?fileURL=../_images/auto_examples/images/sphx_glr_09_monostatic_rcs_002.vtksz) to turn and zoom it.
 
 The [plotting guide](https://documentation.lyceanem.com/en/latest/user_guide/plotting.html) also shows how to export your own scenes as interactive files for a web page. The full [examples gallery](https://documentation.lyceanem.com/en/latest/auto_examples/index.html) has 15 worked examples.
 
