@@ -11,7 +11,7 @@ tags:
   - PyVista
 ---
 
-# LyceanEM 0.2: rewritten from the ground up
+**LyceanEM 0.2: rewritten from the ground up**
 
 LyceanEM 0.2 has been rewritten to run on any computer, with or without a graphics card, and needs no compiler to install. It adds materials per triangle, edge diffraction, creeping waves, multistatic radar cross section and holographic beamforming, and its documentation now has interactive 3D figures.
 
@@ -24,8 +24,6 @@ LyceanEM 0.2 is out. It is a ground-up rewrite of the open-source Python package
 LyceanEM is built for three kinds of problem. The first is rapid virtual prototyping of antenna arrays on vehicles, satellites and other platforms. The second is power beaming and interference, including space-to-ground links over thousands of kilometres, and the third is radar cross section (RCS).
 
 Every model works on arbitrary triangle meshes, from aircraft and shaped reflectors to whole buildings. Version 0.2 replaces the compiled CUDA and Numba code of the 0.1 series with a pure-Python package that runs on graphics processing units (GPUs) and central processing units (CPUs). It adds materials, edge diffraction, creeping waves and holographic beamforming, and the documentation now has 3D figures you can turn and zoom in your browser.
-
-[Interactive Figures](/files/lyceanem-0.2-embeds.html)
 
 <figure style="margin:2em 0;">
   <iframe
