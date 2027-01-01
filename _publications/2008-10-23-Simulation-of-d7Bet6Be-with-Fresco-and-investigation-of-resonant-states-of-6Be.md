@@ -1,8 +1,8 @@
 ---
 title: "Simulation of d(7Be,t)6Be with Fresco, and investigation of resonant states of 6Be"
 collection: publications
-permalink: /publication/2015-05-11-Variable-Geometry-Conformal-Antenna-Array-for-Element-Comparison
-excerpt: 'This paper is about modelling antenna elements within a reconfigurable conformal framework.'
+permalink: /publication/2008-10-23-Simulation-of-d7Bet6Be-with-Fresco-and-investigation-of-resonant-states-of-6Be
+excerpt: 'An ongoing study of the resonant states of 6Be, simulating the d(7Be,t)6Be reaction with Fresco.'
 date: 2008-10-23
 venue: 'Annual Meeting of the Division of Nuclear Physics'
 citation: 'T. G. Pelham, &quot;Simulation of d(7Be,t)6Be with Fresco, and investigation of resonant states of 6Be &quot; 2008 Annual Meeting of the Division of Nuclear Physics, http://meetings.aps.org/link/BAPS.2008.DNP.DA.78'

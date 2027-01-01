@@ -6,7 +6,7 @@ tags:
   - SCOPES
   - Space Based Solar Power
   - LyceanEM
-  - Parliment
+  - Parliament
   - Reset Connect
   - Climate
   - Department for Energy Security and Net Zero

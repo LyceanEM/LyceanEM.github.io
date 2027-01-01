@@ -1,7 +1,7 @@
 ---
 title: "Rapid Antenna and Array Analysis for Virtual Prototyping"
 collection: publications
-permalink: /publication/2021-04-21-Conformal-Antenna-Array-Design-using-Aperture-Synthesis-and-On-platform-modelling
+permalink: /publication/2022-10-25-Rapid-Antenna-and-Array-Analysis-for-Virtual-Prototyping
 excerpt: 'Demonstration of the workflow for rapid antenna array design and analysis using LyceanEM'
 date: 2022-10-25
 venue: 'Radar 2022'

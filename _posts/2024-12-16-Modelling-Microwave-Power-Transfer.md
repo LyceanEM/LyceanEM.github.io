@@ -46,11 +46,11 @@ Amplitude and Phase Optimization](https://apps.dtic.mil/sti/trecms/pdf/AD1128170
 
 **Theoretical Maximum Transfer Efficiency**
 
-$$\tau=\dfrac{\sqrt(A_{t}A_{r})}{\lambda D}$$
+$$\tau=\dfrac{\sqrt{A_{t}A_{r}}}{\lambda D}$$
 
 $\tau$ allowing the maximum possible transfer efficiency $\eta$ to be calculated. 
 
-$$\eta=1-e^{\tau^{2}}$$
+$$\eta=1-e^{-\tau^{2}}$$
 
 ![Power Transfer Comparison for two 4sqm Aperture at 10GHz](/images/BeamformingComparison10GHz4t4sqm.png)
 

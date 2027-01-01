@@ -21,7 +21,7 @@ Space-based Solar Power in Low Earth Orbit
 ## Introduction and Method
 In order to examine the potential for space-based solar power an analytical approach was used to show the design constraints at X-band in terms of satellite transmitter size, receiver size, and orbit, based upon Goubau’s formula for maximum RF transfer efficiency [1].
 
-$$\eta=1-e^{-(\dfrac{\sqrt(A_{t}A_{r})}{\lambda D})^{2}}$$
+$$\eta=1-e^{-(\dfrac{\sqrt{A_{t}A_{r}}}{\lambda D})^{2}}$$
 
 A maximum power density figure of 240W/m2 is used to calculate maximum transmit power including atmospheric and conversion losses [2].
 
@@ -78,9 +78,9 @@ The initial modelling both demonstrates the parameter space for orbital power st
 ## References
 [1] Microwave Power Transmission from an Orbiting Solar Power Station, G. Goubau, Journal of Microwave Power, 1970
 
-[2] Deployable Power Generation and Distribution System (DPGDS), PD Power Systems, https://pdpowersystems.com/mobile-power-systems/
+[2] A Dual Polarization Microwave Power Transmission System for Microwave Propelled Airship Experiment, Y. Fujino, M. Fujita, N. Kaya, S. Kunimi, M. Ishii, N. Ogihara, N. Kusaka, S. Ida, Proceedings of ISAP 96, 1996, Japan
 
-[3] A Dual Polarization Microwave Power Transmission System for Microwave Propelled Airship Experiment, Y. Fujino, M. Fujita, N. Kaya, S. Kunimi, M. Ishii, N. Ogihara, N. Kusaka, S. Ida, Proceedings of ISAP 96, 1996, Japan
+[3] Deployable Power Generation and Distribution System (DPGDS), PD Power Systems, https://pdpowersystems.com/mobile-power-systems/
 
 [4] Microwave Power Transfer With Optimal Number of Rectenna Arrays for Midrange Applications, S. -T. Khang, D. -J. Lee, I. -J. Hwang, T. -D. Yeo and J. -W. Yu, IEEE Antennas and Wireless Propagation Letters, vol. 17, no. 1, pp. 155-159, Jan. 2018, doi: 10.1109/LAWP.2017.2778507
 
