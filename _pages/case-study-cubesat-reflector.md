@@ -11,7 +11,9 @@ author_profile: true
 
 **The result.** Thirty design variations were simulated, with an antenna pattern predicted for each, in 16 minutes. The selected reflector was then prototyped and measured on the platform. The correlation between the predicted and measured patterns was 0.59, with a maximum total directivity of 20.6 dBi predicted and 17.6 dBi measured.
 
-**Why it matters.** A whole family of designs can be compared in minutes, on the platform that will carry the antenna, before anything is built.
+**With LyceanEM 0.2.** A replication of the example written for LyceanEM 0.2, again covering thirty designs, completes in 41 seconds on the same hardware as the original 16 minute run.
+
+**Why it matters.** A whole family of designs can be compared in minutes, and now in under a minute, on the platform that will carry the antenna, before anything is built.
 
 Read the paper: [Rapid Virtual Prototyping for Cubesat Scale Deployable Reflector Antennas](/publication/2025-08-01-Rapid-Virtual-Prototyping-for-Cubesat-Scale-Deployable-Reflector-Antennas), URSI EMTS 2025.
 

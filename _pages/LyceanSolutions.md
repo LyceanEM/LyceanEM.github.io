@@ -21,7 +21,7 @@ What we do
 
 Published results
 ------
-* **[Thirty reflector designs in 16 minutes](/case-studies/cubesat-reflector/).** Reflector antennas for an 8U CubeSat were simulated, and the selected design was then built and measured.
+* **[Thirty reflector designs in 16 minutes](/case-studies/cubesat-reflector/).** Reflector antennas for an 8U CubeSat were simulated, and the selected design was then built and measured. With LyceanEM 0.2 a replication of the same example runs in 41 seconds.
 * **[Power beaming over 5.9 km](/case-studies/power-beaming/).** A link from a 250,000-element transmitter to a one-million-element receiver is simulated in 45 minutes with LyceanEM 0.2.
 * **[A measured room, predicted](/case-studies/anechoic-chamber/).** Predicted and measured radio maps of an anechoic chamber agreed with a correlation of 97.1%.
 
