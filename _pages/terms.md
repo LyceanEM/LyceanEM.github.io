@@ -1,39 +1,26 @@
 ---
 permalink: /terms/
-title: "Terms and Privacy Policy"
-modified: 2016-06-06
+title: "Privacy"
+excerpt: "What this website collects about its visitors, and which outside services it loads."
+modified: 2027-01-01
 ---
 
-{% include base_path %}
-{% include toc %}
+This website is published by Lycean Solutions Ltd. It does not use analytics, advertising or tracking cookies, and it has no forms that collect personal information.
 
-## Privacy Policy
+## Hosting
 
-The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
+The site is hosted on GitHub Pages. GitHub may log technical details of each visit, such as your IP address, for security and to run the service. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+## Outside services this site loads
 
-### Log Files
+* **Equations.** Pages load the MathJax library from the cdnjs network operated by Cloudflare, which receives your IP address when it serves the file.
+* **Comments.** Blog posts load a comment box from utteranc.es. Comments are stored as public issues on GitHub, and posting one requires a GitHub account. Nothing is sent to GitHub on your behalf unless you sign in to comment.
+* **Interactive 3D figures.** Some pages embed viewers from the LyceanEM documentation site, which is hosted by Read the Docs.
 
-Like many other websites, this site uses log files to help learn about when, from where, and how often traffic flows to this site. The information in these log files include:
+## Email
 
-* Internet Protocol addresses (IP)
-* Types of browser
-* Internet Service Provider (ISP)
-* Date and time stamp
-* Referring and exit pages
-* Number of clicks
+If you email us, we use your address and message only to reply to you. We do not share them or add you to a mailing list.
 
-All of this information is not linked to anything that is personally identifiable.
+## Contact
 
-### Cookies and Web Beacons
-
-When you visit this site "convenience" cookies are stored on your computer when you submit a comment to help you log in faster to [Disqus](http://disqus.com) the next time you leave a comment.
-
-Third-party advertisers may also place and read cookies on your browser and/or use web beacons to collect information. This site has no access or control over these cookies. You should review the respective privacy policies on any and all third-party ad servers for more information regarding their practices and how to opt-out.
-
-If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers' websites.
-
-#### Google Analytics
-
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](http://www.google.com/analytics/learn/privacy.html).
+Questions about this page can be sent to [{{ site.author.email }}](mailto:{{ site.author.email }}).

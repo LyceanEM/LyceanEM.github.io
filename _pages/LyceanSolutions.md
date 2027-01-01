@@ -1,26 +1,30 @@
 ---
 layout: archive
-title: "Lycean Solutions"
+title: "Lycean Solutions: electromagnetic modelling and antenna array consultancy"
 permalink: /LyceanSolutions/
+excerpt: "Lycean Solutions predicts how antennas, arrays and microwave beams will perform on real platforms, before hardware is built."
 author_profile: true
+redirect_from:
+  - /consulting/
 ---
 
-{% include base_path %}
+Lycean Solutions helps engineering teams predict how antennas, arrays and microwave beams will perform on real platforms, before hardware is built. The company is led by Dr Timothy Pelham, the author of LyceanEM, with over thirteen years of experience in RF systems, radar systems modelling and electromagnetics.
 
-With over thirteen years of experience in RF systems, radar systems modelling and electromagnetics, Lycean Solutions can offer a wealth of expertise.
+[Email {{ site.author.email }}](mailto:{{ site.author.email }}){: .btn .btn--info}
 
-Training Courses
-=====
-LyceanEM allows for the rapid development of antenna arrays for complex systems, including detailed on platform performance modelling. If you need support developing this capability in house, get in touch to arrange a quote for a training course or custom support. 
+What we do
+------
+* **Antenna arrays on complex platforms.** Performance predictions for array size, polarisation, beamforming architecture and placement on vehicles, aircraft and satellites.
+* **Wireless power transfer and space-based solar power.** Beam efficiency, received power density and stray field maps, from laboratory links to orbit.
+* **Radar cross section and surface design.** Scattering studies and metasurface concepts for shaping reflections.
+* **Training.** Courses and tailored support for teams adopting LyceanEM in house.
 
+Published results
+------
+* **[Thirty reflector designs in 16 minutes](/case-studies/cubesat-reflector/).** Reflector antennas for an 8U CubeSat were simulated, and the selected design was then built and measured.
+* **[Power beaming over 5.9 km](/case-studies/power-beaming/).** A link from a 250,000-element transmitter to a one-million-element receiver was simulated in under six hours.
+* **[A measured room, predicted](/case-studies/anechoic-chamber/).** Predicted and measured radio maps of an anechoic chamber agreed with a correlation of 97.1%.
 
-Rapid Virtual Prototyping of Antenna Arrays for Complex Systems
-======
-If you need performance predictions and guidance for antenna arrays on complex platforms, get in touch to arrange a consultation. Rapidly targeting your performance needs for array size, polarisation, beamforming architecture and even antenna type using a combination of expertise and cutting edge electromagnetics modelling. LyceanEM has been used to demonstrate the viability of numerous antenna array designs in a range of applications including:
-* Mobile Communications
-* Satellite Communications
-* Radar Systems
-
-
-
-
+Get in touch
+------
+To discuss a project or request a quote, email [{{ site.author.email }}](mailto:{{ site.author.email }}).

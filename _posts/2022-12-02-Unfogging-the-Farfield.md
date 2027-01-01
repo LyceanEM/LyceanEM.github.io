@@ -3,11 +3,13 @@ title: 'Unfogging the Farfield'
 date: 2022-12-07
 permalink: /posts/2022/12/Unfogging-the-farfield/
 tags:
+  - Tutorial
   - Electromagnetics
   - Antennas
   - Antenna Arrays
   - Simulation
   
+lyceanem_note: true
 ---
 
 When considering antennas and antenna arrays, one of the more useful and consistent abstractions are that of the `plane 
@@ -63,7 +65,7 @@ In Figure 3 the contour lines denote an angular spacing of 5 degrees, so if ther
 
 [^fn1]: E. Knott and T. B. Senior. "How far is far?" In: IEEE Transactions on Antennas and Propagation 22.5 (Sept. 1974),pp. 732-734. issn: 1558-2221. doi: 10.1109/TAP.1974.1140880.
 
-
+**Try it yourself:** run the [LyceanEM quick start](https://documentation.lyceanem.com/en/latest/getting_started/quickstart.html), which models a horn antenna and plots its pattern.
 
 <script src="https://utteranc.es/client.js"
         repo="LyceanEM/LyceanEM.github.io"

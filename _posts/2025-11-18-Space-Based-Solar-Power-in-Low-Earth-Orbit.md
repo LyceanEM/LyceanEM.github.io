@@ -3,6 +3,7 @@ title: 'Space-based Solar Power in Low Earth Orbit'
 date: 2025-11-18
 permalink: /posts/2025/11/Space-Based-Solar-Power-in-Low-Earth-Orbit/
 tags:
+  - Tutorial
   - Antennas
   - Phased Arrays
   - Beamforming
@@ -88,8 +89,7 @@ The initial modelling both demonstrates the parameter space for orbital power st
 
 [6] Starlink-Based Passive Radar for Earth's Surface Imaging: First Experimental Results, P. Gomez-del-Hoyo and P. Samczynski, IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, vol. 17, pp. 13949-13965, 2024, 
 
-
-
+**Try it yourself:** run the [space-to-ground power beaming example](https://documentation.lyceanem.com/en/latest/auto_examples/10_space_to_ground_link.html).
 
 <script src="https://utteranc.es/client.js"
         repo="LyceanEM/LyceanEM.github.io"
