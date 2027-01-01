@@ -8,6 +8,8 @@ redirect_from:
   - /consulting/
 ---
 
+<img src="/images/lycean-solutions-logo.png" alt="Lycean Solutions logo" width="625" height="181" style="max-width:320px;width:100%;height:auto;margin-bottom:1em;">
+
 Lycean Solutions helps engineering teams predict how antennas, arrays and microwave beams will perform on real platforms, before hardware is built. The company is led by Dr Timothy Pelham, the author of LyceanEM, with over thirteen years of experience in RF systems, radar systems modelling and electromagnetics.
 
 [Email {{ site.author.email }}](mailto:{{ site.author.email }}){: .btn .btn--info}
