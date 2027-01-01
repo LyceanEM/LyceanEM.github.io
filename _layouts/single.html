@@ -55,10 +55,10 @@ layout: default
       <section class="page__content" itemprop="text">
         {% if page.lyceanem_note %}<p class="notice--warning">Written for an earlier version of LyceanEM. Version 0.2 runs on any computer; see the <a href="{{ base_path }}/lyceanem/">LyceanEM page</a>.</p>{% endif %}
         {% if page.collection == 'posts' %}
-          {% comment %}Place the consulting line above the comment box, which each post loads at its end.{% endcomment %}
+          {% comment %}Place the Lycean Solutions line above the comment box, which each post loads at its end.{% endcomment %}
           {% assign parts = content | split: '<script src="https://utteranc.es/client.js"' %}
           {{ parts[0] }}
-          {% include consulting-cta.html %}
+          {% include lycean-solutions-cta.html %}
           {% if parts.size > 1 %}<script src="https://utteranc.es/client.js"{{ parts[1] }}{% endif %}
         {% else %}
           {{ content }}

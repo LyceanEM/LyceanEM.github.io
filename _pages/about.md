@@ -23,4 +23,4 @@ More
 
 Contact
 ------
-For consulting, training or research collaboration, email [{{ site.author.email }}](mailto:{{ site.author.email }}) or see [Consulting](/LyceanSolutions/).
+For project work, training or research collaboration, email [{{ site.author.email }}](mailto:{{ site.author.email }}) or see [Lycean Solutions](/LyceanSolutions/).

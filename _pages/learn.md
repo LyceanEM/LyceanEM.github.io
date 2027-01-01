@@ -20,4 +20,4 @@ What next
 ------
 * Run the examples yourself: [install LyceanEM](/lyceanem/).
 * Read the [theory pages](https://documentation.lyceanem.com/en/latest/theory/index.html) in the LyceanEM documentation for derivations and references.
-* Need a model built for your own system? See [Consulting](/LyceanSolutions/).
+* Need a model built for your own system? See [Lycean Solutions](/LyceanSolutions/).

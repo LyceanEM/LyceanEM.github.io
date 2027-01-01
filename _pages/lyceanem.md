@@ -54,4 +54,4 @@ Current limits
 
 Need help applying it?
 ------
-Lycean Solutions offers training and modelling support. See [Consulting](/LyceanSolutions/).
+Lycean Solutions offers training and modelling support. See [Lycean Solutions](/LyceanSolutions/).

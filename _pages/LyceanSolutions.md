@@ -1,11 +1,9 @@
 ---
 layout: archive
-title: "Lycean Solutions: electromagnetic modelling and antenna array consultancy"
+title: "Lycean Solutions: electromagnetic modelling for antennas, arrays and microwave beams"
 permalink: /LyceanSolutions/
 excerpt: "Lycean Solutions predicts how antennas, arrays and microwave beams will perform on real platforms, before hardware is built."
 author_profile: true
-redirect_from:
-  - /consulting/
 ---
 
 <img src="/images/lycean-solutions-logo.png" alt="Lycean Solutions logo" width="625" height="181" style="max-width:320px;width:100%;height:auto;margin-bottom:1em;">

@@ -19,7 +19,7 @@ Work experience
 ======
 * 2023 - Present: Director
   * Lycean Solutions Ltd
-  * Electromagnetic modelling and antenna array consultancy, and development of LyceanEM.
+  * Electromagnetic modelling and antenna array services, and development of LyceanEM.
 * 2021 - Present: UK Intelligence Community Postdoctoral Research Fellow
   * University of Bristol / Royal Academy of Engineering
   * Current research combines conventional direction finding techniques with electromagnetics modelling, computer vision and RF fingerprinting to develop spatial intelligence as a new way to secure wireless networks.

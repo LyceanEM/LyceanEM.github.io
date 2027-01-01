@@ -10,7 +10,7 @@ locale                   : "en-GB"
 title                    : "LyceanEM and Lycean Solutions"
 title_separator          : "-"
 name                     : &name "Dr Timothy George Pelham"
-description              : &description "Electromagnetics tutorials, the open-source LyceanEM package, and consultancy from Lycean Solutions."
+description              : &description "Electromagnetics tutorials, the open-source LyceanEM package, and engineering services from Lycean Solutions."
 url                      : https://www.lyceanem.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "LyceanEM/LyceanEM.github.io"
@@ -228,7 +228,7 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # _consulting
+  # _LyceanSolutions
   - scope:
       path: ""
       type: LyceanSolutions

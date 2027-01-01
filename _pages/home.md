@@ -1,11 +1,11 @@
 ---
 permalink: /
 title: "Electromagnetics modelling for antenna arrays, power beaming and radar"
-excerpt: "Electromagnetics tutorials, the open-source LyceanEM package, and consultancy from Lycean Solutions."
+excerpt: "Electromagnetics tutorials, the open-source LyceanEM package, and engineering services from Lycean Solutions."
 author_profile: true
 ---
 
-This site teaches practical electromagnetics modelling, documents the open-source LyceanEM package, and is the home of Lycean Solutions, the consultancy led by LyceanEM's author.
+This site teaches practical electromagnetics modelling, documents the open-source LyceanEM package, and is the home of Lycean Solutions, the company led by LyceanEM's author.
 
 Learn electromagnetics
 ------
@@ -23,7 +23,7 @@ Work with Lycean Solutions
 ------
 Performance predictions for antenna arrays on real platforms, wireless power transfer studies, radar cross section work and training.
 
-[See consulting services](/LyceanSolutions/){: .btn .btn--info}
+[See what Lycean Solutions offers](/LyceanSolutions/){: .btn .btn--info}
 
 Latest posts
 ------
