@@ -1,0 +1,14 @@
+---
+title: "Spatially Intelligent Patrol Routes for Concealed Emitter Localization by Robot Swarms"
+collection: publications
+permalink: /publication/2025-10-29-Spatially-Intelligent-Patrol-Routes-for-Concealed-Emitter-Localization-by-Robot-Swarms
+excerpt: 'A method for designing spatially intelligent robot swarm behaviours to localise concealed radio emitters. Differential evolution is used to generate geometric patrol routes that localise unknown signals independently of emitter parameters. In simulations of a four-robot swarm, directional antennas gave an average detection success rate of 98.75%, compared to 80.25% for omnidirectional antennas.'
+date: 2025-10-29
+paperurl: 'https://arxiv.org/abs/2510.14018'
+venue: '2025 IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR)'
+citation: 'Morris, A., Pelham, T., & Hunt, E. R. (2025). Spatially Intelligent Patrol Routes for Concealed Emitter Localization by Robot Swarms. In 2025 IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR) (pp. 108-114). Institute of Electrical and Electronics Engineers (IEEE). https://doi.org/10.1109/SSRR68451.2025.11391260'
+---
+
+This paper introduces a method for designing spatially intelligent robot swarm behaviors to localize concealed radio emitters. We use differential evolution to generate geometric patrol routes that localize unknown signals independently of emitter parameters, a key challenge in electromagnetic surveillance. Patrol shape and antenna type are shown to influence information gain, which in turn determines the effective triangulation coverage. We simulate a four-robot swarm across eight configurations, assigning pre-generated patrol routes based on a specified patrol shape and sensing capability (antenna type: omnidirectional or directional). An emitter is placed within the map for each trial, with randomized position, transmission power and frequency. Results show that omnidirectional localization success rates are driven primarily by source location rather than signal properties, with failures occurring most often when sources are placed in peripheral areas of the map. Directional antennas are able to overcome this limitation due to their higher gain and directivity, with an average detection success rate of 98.75% compared to 80.25% for omnidirectional. Average localization errors range from 1.01 to 1.30 m for directional sensing and 1.67 to 1.90 m for omnidirectional sensing; while directional sensing also benefits from shorter patrol edges. These results demonstrate that a swarm's ability to predict electromagnetic phenomena is directly dependent on its physical interaction with the environment. Consequently, spatial intelligence, realized here through optimized patrol routes and antenna selection, is a critical design consideration for effective robotic surveillance.
+
+The published version is available from [IEEE](https://doi.org/10.1109/SSRR68451.2025.11391260).

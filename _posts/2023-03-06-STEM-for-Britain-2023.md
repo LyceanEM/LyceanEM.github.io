@@ -4,7 +4,7 @@ date: 2023-03-06
 permalink: /posts/2023/03/STEM-for-Britain-2023/
 tags:
   - Electromagnetics
-  - Parliment
+  - Parliament
   - Antenna Arrays
   - Simulation
   - Space Based Solar Power

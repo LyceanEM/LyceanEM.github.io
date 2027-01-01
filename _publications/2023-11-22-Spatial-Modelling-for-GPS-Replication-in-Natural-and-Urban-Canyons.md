@@ -24,5 +24,5 @@ An initial look at an open dataset of LIDAR, Computer Vision, and GNSS data is p
 model produced from this dataset, comparing the expected and measured line of sight and multipath contributions
 from GPS sources while moving around Bristol, from unobstructed surroundings to deep natural and urban canyons.
 
-[Poster](..%2Ffiles%2FSpatialModellingforGPSReplication.pdf)
+[Poster](/files/SpatialModellingforGPSReplication.pdf)
 

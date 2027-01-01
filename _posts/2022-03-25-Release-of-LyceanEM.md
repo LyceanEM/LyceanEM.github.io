@@ -16,7 +16,7 @@ That said, LyceanEM allows the user to carry out a wide range of tasks relating 
 
 This is part of the workflow made possible within LyceanEM, and demonstrated in my paper [Conformal Antenna Array Design Using Aperture Synthesis and On-Platform Modelling](https://ieeexplore.ieee.org/document/9408625).
 
-The documentation can be found [here](https://lyceanem-python.readthedocs.io/en/latest/), and the code [here](https://github.com/LyceanEM/LyceanEM-Python). I will be continuing to develop the codebase, extending the models and providing examples for each major function.
+The documentation can be found [here](https://documentation.lyceanem.com/en/latest/), and the code [here](https://github.com/LyceanEM/LyceanEM-Python). I will be continuing to develop the codebase, extending the models and providing examples for each major function.
 
 If you have any questions about LyceanEM, how to use it, or help implementing it for your desired end use please get in contact.
 

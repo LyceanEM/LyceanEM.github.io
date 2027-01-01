@@ -3,6 +3,7 @@ title: 'Beamforming and Steering Efficiency in Phased Array Antennas'
 date: 2025-9-08
 permalink: /posts/2025/9/Beamforming-and-Steering-Efficiency/
 tags:
+  - Tutorial
   - Antennas
   - Phased Arrays
   - Beamforming
@@ -48,24 +49,24 @@ While steering efficiency is a useful metric in it's own right, it does not acco
 
 $\eta_{sep}=\eta_{ap}\dfrac{FOV}{4\pi}$
 
-This can be demonstrated using the LyceanEM [Array Beamforming](https://documentation.lyceanem.com/en/latest/auto_examples/05_array_beamforming.html#sphx-glr-auto-examples-05-array-beamforming-py) example for a 10GHz conformal antenna array mounted on a UAV, as shown in **Figure 2**. The achieved gain at each command angle can be calculated using LyceanEM and Wavefront Beamforming, and the steering efficiency calculated.
+This can be demonstrated using the LyceanEM [Array Beamforming](https://documentation.lyceanem.com/en/latest/auto_examples/05_array_beamforming.html#sphx-glr-auto-examples-05-array-beamforming-py) example for a 10GHz conformal antenna array mounted on a UAV, as shown in **Figure 3**. The achieved gain at each command angle can be calculated using LyceanEM and Wavefront Beamforming, and the steering efficiency calculated.
 
 This antenna array provides a steering efficiency of 3%. As LyceanEM does not include mutual coupling and other losses, the aperture efficiency is 100%, leading to a steering efficiency product of 3%. This can be observed by comparison to **Figure 3** which shows the maximum directivity envelope for the antenna, and the effects of the sharply curving array and the blockages provided by the UAV itself on the achievable directivity.
 
-<iframe src="/files/example05results.html" height="800" width="1000"></iframe>
+<iframe src="/files/example05results.html" title="Interactive 3D plot: maximum beamformed directivity of the conformal array on the demo UAV" loading="lazy" style="display:block;width:100%;height:800px;border:1px solid #ccc;"></iframe>
 **Figure 3: Achieved Gain for a 10GHz Conformal Antenna Array mounted on a UAV.**
 
 While this does give a useful overview of the antenna array performance, it is not always very intuitive in terms of how the antenna array pattern changes with command angle. This is where an animation can be useful to give an understanding of the dynamics involved. A scan from $-90^{o}$ to $90^{o}$ in azimuth at $-15^{o}$ in elevation is shown in **Figure 4**. This animation was created using PyVista, and shows the achieved gain at each command angle, along with the UAV structure and antenna array geometry.
 
-<video width="800" height="1000" controls loop="" muted = "" autoplay="">
-    <source src="https://github.com/LyceanEM/LyceanEM.github.io/raw/refs/heads/master/files/Beamforming_Animation.mp4" type="video/mp4">
+<video style="width:100%;height:auto;" controls loop muted autoplay playsinline>
+    <source src="/files/Beamforming_Animation.mp4" type="video/mp4">
 </video>
 
 **Figure 4: Animated Achieved Gain for a 10GHz Conformal Antenna Array mounted on a UAV, scanning from -90 to 90 in Azimuth**
 
-[1]  P. Hannan, "The element-gain paradox for a phased-array antenna," in IEEE Transactions on Antennas and Propagation, vol. 12, no. 4, pp. 423-433, July 1964, doi: [10.1109/TAP.1964.1138237](https://ieeexplore-ieee-org.bris.idm.oclc.org/document/1138237)
+[1]  P. Hannan, "The element-gain paradox for a phased-array antenna," in IEEE Transactions on Antennas and Propagation, vol. 12, no. 4, pp. 423-433, July 1964, doi: [10.1109/TAP.1964.1138237](https://doi.org/10.1109/TAP.1964.1138237)
 
-[2]: J. G. Marin and J. Hesselbarth, "Figure of Merit for Beam-Steering Antennas," 2019 12th German Microwave Conference (GeMiC), Stuttgart, Germany, 2019, pp. 44-47, doi: [10.23919/GEMIC.2019.8698122](https://ieeexplore-ieee-org.bris.idm.oclc.org/document/8698122) 
+[2] J. G. Marin and J. Hesselbarth, "Figure of Merit for Beam-Steering Antennas," 2019 12th German Microwave Conference (GeMiC), Stuttgart, Germany, 2019, pp. 44-47, doi: [10.23919/GEMIC.2019.8698122](https://doi.org/10.23919/GEMIC.2019.8698122) 
 
 
 <script src="https://utteranc.es/client.js"

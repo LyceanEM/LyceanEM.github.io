@@ -28,11 +28,11 @@ LyceanEM Release 0.1.0
 There is one slight fly in the ointment which is that due to the need to build the examples on a computer with a GPU I have not yet been able to deploy interactive plots to make the best use of pyvista's capabilities. However, any interested developer or engineer with an Nvidia GPU can download the examples and run them within about 10 minutes for all of them.
 In addition, the benefit of a website like this is that I can embed the resulting plots as exported html pages, allowing the interested to interact with them without the need for any simulations or installation.
 
-<iframe src="/files/example02results.html" height="800" width="1000"></iframe>
+<iframe src="/files/example02results.html" title="Interactive 3D plot: array pattern of the conformal array on the demo UAV" loading="lazy" style="display:block;width:100%;height:800px;border:1px solid #ccc;"></iframe>
 
 The first example is the antenna array pattern for the 10GHz conformal antenna array mounted on the demo UAV and drawn from [example 02](https://documentation.lyceanem.com/en/latest/auto_examples/02_coherently_polarised_array.html). This shows the resultant antenna array pattern without any beamforming in particular. 
 
-<iframe src="/files/example05results.html" height="800" width="1000"></iframe>
+<iframe src="/files/example05results.html" title="Interactive 3D plot: maximum beamformed directivity of the conformal array on the demo UAV" loading="lazy" style="display:block;width:100%;height:800px;border:1px solid #ccc;"></iframe>
 
 The second example is the achieved maximum beamformed directivity pattern for the same antenna array and [example 05](https://documentation.lyceanem.com/en/latest/auto_examples/05_array_beamforming.html). This can be achieved with the use of a function call to predict the antenna element patterns for the demo conformal array, then a second function call to beamform the resultant patterns with a number of different algorithms. The resultant pattern of achieved directivity at each command angle can then be plotted. This gives an excellent overview of the capability of [LyceanEM](https://documentation.lyceanem.com/en/latest/) for assessing the overall antenna array performance in terms of controllable directive gain.
 
@@ -42,16 +42,16 @@ Space-based Solar Power
 `LyceanEM` has been developed by the SCOPES project, funded by the Net Zero Innovation Portfolio, to support the development of Space-based Solar Power (SBSP) systems. The project is a collaboration between the University of Bristol and Virtus Solis, and aims to develop the computational tools required to design and operate the gigascale antenna arrays required for SBSP. To this end the release of version 0.1.0 marks the first open release of `LyceanEM` with a CUDA engine which is capable of splitting a model across multiple GPUs with the right scripting, and simulating truly enormous models in a short space of time.
 
 **Wavefront Beamforming for Receiver**
-<iframe src="/files/SBSP_Aperturev1.html" height="800" width="1000"></iframe>
+<iframe src="/files/SBSP_Aperturev1.html" title="Interactive 3D plot: wavefront beamforming, power density on the receiver" loading="lazy" style="display:block;width:100%;height:800px;border:1px solid #ccc;"></iframe>
 
 **Wavefront Beamforming for Terrain**
-<iframe src="/files/SBSP_Terrainv1.html" height="800" width="1000"></iframe>
+<iframe src="/files/SBSP_Terrainv1.html" title="Interactive 3D plot: wavefront beamforming, power density on the terrain" loading="lazy" style="display:block;width:100%;height:800px;border:1px solid #ccc;"></iframe>
 
 **Retrodirective Beamforming for Receiver**
-<iframe src="/files/SBSP_Aperturev2.html" height="800" width="1000"></iframe>
+<iframe src="/files/SBSP_Aperturev2.html" title="Interactive 3D plot: retrodirective beamforming, power density on the receiver" loading="lazy" style="display:block;width:100%;height:800px;border:1px solid #ccc;"></iframe>
 
 **Retrodirective Beamforming for Terrain**
-<iframe src="/files/SBSP_Terrainv2.html" height="800" width="1000"></iframe>
+<iframe src="/files/SBSP_Terrainv2.html" title="Interactive 3D plot: retrodirective beamforming, power density on the terrain" loading="lazy" style="display:block;width:100%;height:800px;border:1px solid #ccc;"></iframe>
 
 The third dynamic example is one which is particularly interesting, and is so large it really has to be shown in four parts. This is because it shows the resultant power density for a scale model of a Space-based Solar Power system, with the receiver located just outside Walton-in-Gordano. The map tile use is drawn from the National Lidar Programme, and includes the receiving antenna array with 1 million antenna elements. This array is illuminated from a transmitting antenna array located over 5.9km away on the elevation and azimuth bearing which a notional geostationary Space-based solar power plant might be located. This example demonstrates a power transfer efficiency of 85% using Retrodirective Beamforming, compared to only 82% using Wavefront Beamforming. This equates to a total received power from the station of 191.7kW.
 

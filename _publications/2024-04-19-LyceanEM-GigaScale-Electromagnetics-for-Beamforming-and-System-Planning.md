@@ -2,13 +2,7 @@
 title: "LyceanEM: GigaScale Electromagnetics for Beamforming and System Planning"
 collection: publications
 permalink: /publication/2024-04-19-LyceanEM-GigaScale-Electromagnetics-for-Beamforming-and-System-Planning
-excerpt: 'Global Navigation Satellite System (GNSS) data has become a stable of modern life, whether delivered through a
-smartphone, vehicle, or as part of an industrial dataset. The expectation of reliable position and time information,
-irrespective of the environment, becomes challenging in tunnels and canyons with significant multipath, whether
-natural or urban.
-An initial look at an open dataset of LIDAR, Computer Vision, and GNSS data is presented, combined with a channel
-model produced from this dataset, comparing the expected and measured line of sight and multipath contributions
-from GPS sources while moving around Bristol, from unobstructed surroundings to deep natural and urban canyons.'
+excerpt: 'LyceanEM is being developed under the SCOPES project as a scalable computational model for gigascale antenna array design, to predict the power transfer beam of a space-based solar power station and the effect of the beamforming architecture on received power.'
 date: 2024-04-19
 paperurl: 'https://research-information.bris.ac.uk/en/publications/lyceanem-gigascale-electromagnetics-for-beamforming-and-system-pl'
 venue: 'International Conference on Energy from Space'

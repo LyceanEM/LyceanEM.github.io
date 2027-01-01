@@ -31,7 +31,7 @@ While only initial processing work has been done, I have included a map of the 7
 
 There is further information in my poster on the topic for the Operating in the Future Electromagnetic Environment Symposium, which can be found in my [publications](https://lyceanem.com/publication/2023-11-22-Spatial-Modelling-for-GPS-Replication-in-Natural-and-Urban-Canyons).
 
-<iframe src="/files/Satellite_Availability.html" height="800" width="1000"></iframe>
+<iframe src="/files/Satellite_Availability.html" title="Interactive map of satellite availability along the measurement tracks" loading="lazy" style="display:block;width:100%;height:800px;border:1px solid #ccc;"></iframe>
 
 [Direct Link](/files/Satellite_Availability.html)
 

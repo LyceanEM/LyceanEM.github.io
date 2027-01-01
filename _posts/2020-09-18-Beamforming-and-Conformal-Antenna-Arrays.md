@@ -3,7 +3,9 @@ title: 'Beamforming and Conformal Antenna Arrays'
 date: 2020-09-18
 permalink: /posts/2020/09/Beamforming-and-Conformal-Antenna-Arrays/
 tags:
+  - Tutorial
   - LyceanEM
+lyceanem_note: true
 ---
 
 In order to predict the performance envelope of an array, the effects of beamforming the aperture need to be taken into account. The array is modelled using electric current sources to replicate the individual elements and &quot;Equal Gain Combining&quot; to form the beam efficiently in along the desired directions.
@@ -31,6 +33,8 @@ One of the major consequences of array polarization is it's influence on the arr
 ![Beamforming along the direction of flight](/images/UAVBeamformedAz0Elm30.png "Point cloud log plot of the total directivity pattern when beamformed to Azimuth 0 degrees, and Elevation -30 degrees")
 
 ![Beamforming along the direction of flight](/images/UAVBeamformedAz0Elm60.png "Point cloud log plot of the total directivity pattern when beamformed to Azimuth 0 degrees, and Elevation -60 degrees")
+
+**Try it yourself:** run the [array beamforming example](https://documentation.lyceanem.com/en/latest/auto_examples/05_array_beamforming.html), which forms and steers beams from a conformal array on a UAV.
 
 <script src="https://utteranc.es/client.js"
         repo="LyceanEM/LyceanEM.github.io"

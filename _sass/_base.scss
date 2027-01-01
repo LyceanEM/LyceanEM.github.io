@@ -10,7 +10,7 @@ html {
 body {
   margin: 0;
   padding: 0;
-  padding-bottom: 9em;
+  padding-bottom: 14em; /* room for the footer, which now carries the company details */
   color: $text-color;
   font-family: $global-font-family;
   line-height: 1.5;

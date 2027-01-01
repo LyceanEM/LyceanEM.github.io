@@ -3,7 +3,9 @@ title: 'Rapid EM Modelling'
 date: 2020-09-02
 permalink: /posts/2020/09/Rapid-EM-Modelling/
 tags:
+  - Tutorial
   - LyceanEM
+lyceanem_note: true
 ---
 
 Rapid Electromagnetics modelling for mobile platforms
@@ -24,3 +26,6 @@ In this way the Etheta, and Ephi patterns can be viewed and evaluated.
 
 Indeed the resultant total directivity pattern can also be calculated. However, this method is presented here without beamforming so it does not yet provide the &quot;True&quot; performance envelope in terms of say maximum achievable gain and steering efficiency. But this is an implementation problem, and one that is easily rectified.
 ![Total Directivity](/images/UAVBoresightDirectivity6GHzEz.png "Total Directivity pattern")
+
+**Try it yourself:** run the [aperture projection example](https://documentation.lyceanem.com/en/latest/auto_examples/01_aperture_projection.html), which predicts the performance envelope of an array on the same kind of UAV.
+

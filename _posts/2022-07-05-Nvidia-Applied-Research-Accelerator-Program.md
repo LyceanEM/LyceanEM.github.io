@@ -21,7 +21,7 @@ This grant allows me to extend my Spatial Intelligence Sensor Network from a sin
 
 <script src="https://utteranc.es/client.js"
         repo="LyceanEM/LyceanEM.github.io"
-        issue-term="LyceanEM-Examples"
+        issue-term="Nvidia-Applied-Research-Accelerator-Program"
         theme="github-light"
         crossorigin="anonymous"
         async>
