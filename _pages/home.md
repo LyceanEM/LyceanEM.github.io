@@ -5,7 +5,7 @@ excerpt: "Electromagnetics tutorials, the open-source LyceanEM package, and engi
 author_profile: true
 ---
 
-This site teaches practical electromagnetics modelling, documents the open-source LyceanEM package, and is the home of Lycean Solutions, the company led by LyceanEM's author.
+This site teaches practical electromagnetics modelling, documents the open-source LyceanEM package, and is the home of Lycean Solutions.
 
 Learn electromagnetics
 ------
